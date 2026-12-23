@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Pin-Wen Chen (陳品彣) — underwater archaeologist from Taiwan and PhD candidate in Nautical Archaeology at Texas A&M University, researching Chinese ship models in Western museums.">
   <title>Pin-Wen Chen · Nautical Archaeologist</title>
+  <meta name="claude:search" content="Portfolio website of a nautical archaeologist, designed as a dive: scrolling down moves from a sea-surface photo through darkening water to a sandy seabed, with a depth gauge at the side. Covers biography, research, field seasons, writing, press and contact.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Noto+Serif+TC:wght@400;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,18 +25,18 @@
     <a class="top-name" href="index.html">Pin-Wen Chen</a>
     <button class="top-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="top-nav" aria-label="Main">
-      <a href="about.html">About</a>
-      <a href="research.html">Research</a>
-      <a href="experience.html">Experience</a>
-      <a href="publications.html">Publications</a>
-      <a href="media.html">Outreach</a>
-      <a class="top-contact" href="mailto:pwc@tamu.edu">Get in touch</a>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#fieldwork">Dive log</a>
+      <a href="#writing">Writing</a>
+      <a href="#press">Press &amp; film</a>
+      <a class="top-contact" href="#contact">Get in touch</a>
     </nav>
   </header>
 
   <!-- 0 m · Surface -->
   <section class="surface" data-depth="0">
-    <img class="surface-img" src="ocean.jpg" alt="" >
+    <img class="surface-img" src="img/ocean.jpg" alt="" >
     <div class="surface-shade"></div>
     <p class="surface-cjk" lang="zh-Hant">陳品彣</p>
     <div class="surface-text">
@@ -47,125 +48,139 @@
 
   <main id="main">
 
-    <!-- 6 m · About -->
     <section class="layer tone-1" id="about" data-depth="6">
       <div class="layer-mark"><span class="depth">6 m</span><span class="layer-name">Who I am</span></div>
       <div class="about">
-        <figure class="about-photo">
-          <img src="portrait.jpg" alt="Portrait of Pin-Wen Chen" loading="lazy">
-        </figure>
+        <figure class="about-photo"><img src="img/portrait.jpg" width="1300" height="1398" alt="Pin-Wen Chen speaking into a microphone at a conference" loading="lazy"></figure>
         <div class="about-text">
-          <p class="big">PhD candidate in the Nautical Archaeology Program at Texas A&amp;M University. Before that, a decade between Taiwan, France, Ireland and the United States, on excavations, in archives and at sea.</p>
-          <p>I worked with Taiwan's national underwater archaeology team on surveys around Penghu and Green Island, including the work that identified the Green Island 1 wreck as the British brigantine <em>Susan Douglas</em>. I trained in maritime archaeology in Marseille and public history in Dublin. My work sits where underwater fieldwork, museum collections and digital documentation meet.</p>
-          <dl class="facts">
-            <div><dt>Based in</dt><dd>College Station, Texas</dd></div>
-            <div><dt>Logged dives</dt><dd>250+</dd></div>
-            <div><dt>Languages</dt><dd>Mandarin, Taiwanese, English, French</dd></div>
-            <div><dt>Writes as</dt><dd>Sunken Memory 潛入歷史</dd></div>
-          </dl>
-          <a class="link" href="about.html">Full biography and education</a>
+          <p class="big">I am a PhD candidate in the Nautical Archaeology Program at Texas A&amp;M University. Before that I spent years between Taiwan, France and Ireland, on excavations, in archives and at sea.</p>
+          <p>I worked with Taiwan’s national underwater archaeology team, including the research that identified the Green Island 1 wreck as the British brigantine <em>Susan Douglas</em>.</p>
         </div>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>PhD, Nautical Archaeology, Texas A&amp;M University, in progress</dd><dd>M.A. Maritime and Coastal Archaeology, Aix-Marseille University, 2020</dd><dd>M.Phil. Public History and Cultural Heritage, Trinity College Dublin, 2018</dd><dd>B.A. Journalism and History, National Chengchi University, 2015</dd></div>
+          <div><dt>Diving</dt><dd>250+ logged dives. PADI Divemaster and French scientific diver.</dd><dt class="next">Languages</dt><dd>Mandarin, Taiwanese, English, French</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- 15 m · Research -->
     <section class="layer tone-2" id="research" data-depth="15">
-      <div class="layer-mark"><span class="depth">15 m</span><span class="layer-name">Dissertation research</span></div>
+      <div class="layer-mark"><span class="depth">15 m</span><span class="layer-name">Doctoral research</span></div>
       <div class="research">
         <div class="research-text">
-          <h2>Chinese ship models as cultural translation</h2>
-          <p>In the early twentieth century, Western museums commissioned and collected models of Chinese seagoing ships. They are often the most detailed record we have of vessels that left no wreck.</p>
-          <p>I document these models in 3D across European collections, then read them against historical records and archaeological evidence: what they tell us about Chinese shipbuilding, and what they reveal about how Western scholars chose to record it.</p>
-          <a class="link" href="research.html">Research portfolio</a>
+          <h2>Chinese ship models in Western museums</h2>
+          <p>In the early twentieth century, Western museums collected models of Chinese seagoing ships. Many record vessels that no longer survive.</p>
+          <p>I record these models in 3D and read them against historical records and shipwreck evidence. I am interested in what they tell us about Chinese shipbuilding, and in the people who chose to collect them.</p>
         </div>
-        <figure class="research-photo">
-          <img src="ship-model.jpg" alt="A Chinese junk model on a lab table next to a handheld 3D scanner" loading="lazy">
-          <figcaption>Junk model before scanning, with a structured-light scanner and reference drawing.</figcaption>
-        </figure>
+        <figure class="research-photo"><img src="img/austin.jpg" width="1600" height="1200" alt="Pin-Wen Chen presenting beside a research poster" loading="lazy"><figcaption>Presenting ship model research in Austin, Texas, 2026.</figcaption></figure>
       </div>
     </section>
 
-    <!-- Thermocline: light to dark -->
     <div class="thermocline" aria-hidden="true"></div>
 
-    <!-- 24 m · Fieldwork -->
     <section class="layer tone-3" id="fieldwork" data-depth="24">
       <div class="layer-mark"><span class="depth">24 m</span><span class="layer-name">Dive log</span></div>
-      <div class="field">
-        <figure class="field-photo">
-          <img src="diving-wall.jpg" alt="A diver recording a submerged stone feature" loading="lazy">
-        </figure>
-        <div class="field-log">
-          <h2>Field seasons</h2>
-          <table>
-            <caption class="sr">Field projects, most recent first</caption>
-            <thead><tr><th scope="col">Year</th><th scope="col">Site</th><th scope="col">Work</th></tr></thead>
-            <tbody>
-              <tr><td>2025</td><td>DPAA survey 25-2DK<span>Denmark</span></td><td>Survey of a Second World War site</td></tr>
-              <tr><td>2025</td><td>Kalamota Shipwreck Project<span>Croatia</span></td><td>Survey, excavation, artifact inventory</td></tr>
-              <tr><td>2024</td><td>Serçe Limanı Hellenistic wreck<span>Turkey</span></td><td>Survey and excavation</td></tr>
-              <tr><td>2022–23</td><td>Penghu and Green Island<span>Taiwan</span></td><td>Inventory, site recording, reports</td></tr>
-              <tr><td>2019, 22</td><td>Aigina Harbour City<span>Greece</span></td><td>Survey and excavation</td></tr>
-              <tr><td>2019</td><td>Fossae Marianae<span>France</span></td><td>MoMArch field school</td></tr>
-            </tbody>
-          </table>
-          <a class="link" href="research.html#fieldwork">All field projects</a>
+      <div>
+        <figure class="field-photo"><img src="img/diver.jpg" width="2048" height="1536" alt="A diver working beside a rock face on the seabed" loading="lazy"></figure>
+        <h2>Field seasons</h2>
+        <table>
+          <caption class="sr">Field projects, most recent first</caption>
+          <thead><tr><th scope="col">Year</th><th scope="col">Site</th><th scope="col">Work</th></tr></thead>
+          <tbody>
+            <tr><td>2026</td><td>Lake Erie field school<span>Pennsylvania, USA</span></td><td>Teaching assistant; training in underwater recording</td></tr>
+            <tr><td>2025, 2026</td><td>Kalamota Shipwreck Project<span>Croatia</span></td><td>Survey, excavation, artifact inventory</td></tr>
+            <tr><td>2025</td><td>DPAA survey 25-2DK<span>Denmark</span></td><td>Survey of a Second World War site</td></tr>
+            <tr><td>2024</td><td>Serçe Limanı Hellenistic wreck<span>Turkey</span></td><td>Survey and excavation</td></tr>
+            <tr><td>2022–23</td><td>Penghu and Green Island<span>Taiwan</span></td><td>Survey, site recording, artifact inventory</td></tr>
+            <tr><td>2019, 2022</td><td>Ancient Greek ship sheds<span>Aegina, Greece</span></td><td>Survey and excavation</td></tr>
+            <tr><td>2021</td><td>Chong-De archaeological site<span>Hualien, Taiwan</span></td><td>Excavation and survey on land</td></tr>
+            <tr><td>2019</td><td>Fossae Marianae<span>Fos-sur-Mer, France</span></td><td>MoMArch field school</td></tr>
+          </tbody>
+        </table>
+        <div class="snaps">
+          <figure class="wide"><img src="img/surfacing.jpg" width="1600" height="1066" alt="Pin-Wen Chen in dive gear at the boat ladder, smiling" loading="lazy"><figcaption>Back at the surface</figcaption></figure>
+          <figure class="tall"><img src="img/drysuit.jpg" width="912" height="1600" alt="Pin-Wen Chen in a drysuit on deck" loading="lazy"><figcaption>On deck before a dive</figcaption></figure>
+          <figure class="sq"><img src="img/team.jpg" width="900" height="900" alt="Project team on a boat with a dive flag" loading="lazy"><figcaption>Kalamota Shipwreck Project team, Croatia, 2025</figcaption></figure>
+          <figure class="sq"><img src="img/virazon.jpg" width="1000" height="939" alt="Pin-Wen Chen on the quay in front of the research vessel Virazon II" loading="lazy"><figcaption>With the research vessel Virazon II, Turkey, 2024</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- 32 m · Writing & outreach -->
-    <section class="layer tone-4" id="outreach" data-depth="32">
-      <div class="layer-mark"><span class="depth">32 m</span><span class="layer-name">Writing and outreach</span></div>
-      <div class="outreach">
-        <div class="outreach-intro">
-          <h2>Bringing it back up</h2>
-          <p>I trained as a journalist before I became an archaeologist. Since 2017 I have run <em>Sunken Memory 潛入歷史</em>, writing in Traditional Chinese about shipwrecks, underwater heritage and life in the field.</p>
-          <a class="link" href="https://www.instagram.com/sunken_memory/" target="_blank" rel="noopener">Sunken Memory on Instagram</a>
+    <section class="layer tone-4" id="writing" data-depth="30">
+      <div class="layer-mark"><span class="depth">30 m</span><span class="layer-name">Writing</span></div>
+      <div>
+        <h2>Papers and articles</h2>
+        <ul class="writing">
+          <li><span class="w-year">2026</span><span class="w-title">Diving into Anthropology <span class="cjk" lang="zh-Hant">潛入人類學：美國德州農工大學船舶考古組博士課程紀行</span></span><span class="w-venue">Journal of Ocean and Underwater Technology 36(3), 68–76. In Chinese.</span></li>
+          <li><span class="w-year">2026</span><span class="w-title">Objects in Motion: Epistemic Displacement and the Digital Repatriation of Chinese Ship Models</span><span class="w-venue">Texas Association for Asian American Diaspora Studies, Houston</span></li>
+          <li><span class="w-year">2026</span><span class="w-title">Shipwrecks as Dissonant Heritage and the Ethics of Dark Tourism</span><span class="w-venue">Society for Applied Anthropology, Albuquerque</span></li>
+          <li><span class="w-year">2026</span><span class="w-title">Teaching Digital Documentation through the Wells Collection Ship Models</span><span class="w-venue">With N. Zhou and B. English. New Directions in Anthropology, Austin</span></li>
+          <li><span class="w-year">2024</span><span class="w-title"><a href="https://histarcheo.hypotheses.org/1346">Archival Research on Shipwrecks in Taiwan’s Waters</a></span><span class="w-venue">With C.-L. Lee. European Association of Archaeologists, Rome</span></li>
+          <li><span class="w-year">2024</span><span class="w-title"><a href="https://storystudio.tw/article/gushi/story-unboxing-38-cijin-hellship">POW Hell Ships to Taiwan <span class="cjk" lang="zh-Hant">駛向臺灣的地獄航行</span></a></span><span class="w-venue">Story Studio. In Chinese.</span></li>
+          <li><span class="w-year">2023</span><span class="w-title"><a href="https://tmec.ntou.edu.tw/p/406-1016-89878,r130.php?Lang=zh-tw">Diving into History <span class="cjk" lang="zh-Hant">潛入歷史：臺灣水下考古隊的海洋尋跡</span></a></span><span class="w-venue">Taiwan Marine Education Center Newsletter 32. In Chinese.</span></li>
+          <li><span class="w-year">2022</span><span class="w-title"><a href="https://www.oac.gov.tw/ebook/20/">Underwater Cultural Heritage in France <span class="cjk" lang="zh-Hant">法國水下文化資產的保存與教育推廣</span></a></span><span class="w-venue">International Ocean Information 20, 7–11. In Chinese and English.</span></li>
+          <li><span class="w-year">2019</span><span class="w-title"><a href="https://twepress.net/article_info/184">A Day in the Life of a French Underwater Archaeologist <span class="cjk" lang="zh-Hant">法國水下考古員的一日</span></a></span><span class="w-venue">Taiwan Women in Science and Technology Newsletter 139. In Chinese.</span></li>
+        </ul>
+<details><summary>Earlier papers, 2018 to 2023</summary><ul>
+      <li>A New Definition of the Northern Hualien Iron Age Archaeological Culture: Buluowan Culture. <span class="w-venue">Taiwan Archaeology Annual Conference, Taipei, 2023.</span></li>
+      <li>Archival Research of Underwater Cultural Heritage around Taiwan Seas. <span class="w-venue">International Conference on Tamsui Studies, New Taipei City, 2022.</span></li>
+      <li><a href="https://storymaps.arcgis.com/stories/e726c8f7f2f24dffa2c472ecd2294a24">Underwater Cultural Heritage Management: In-situ Preservation and Training Courses for the Diving Community in Taiwan.</a> <span class="w-venue">4th Asia-Pacific Conference on Underwater Cultural Heritage, Keelung, 2021.</span></li>
+      <li>The Formosa Prisoner of War Camps. <span class="w-venue">European Association of Taiwan Studies, Zurich, 2018.</span></li>
+    </ul></details>
+<details><summary>Technical reports and theses</summary><ul>
+      <li>Archaeological testing at the Fanthorp Inn State Historic Site (41GM79), Grimes County, Texas. <span class="w-venue">With P. Bojakowski and B. Dean, 2025.</span></li>
+      <li>Underwater cultural heritage inventory management and target verification. <span class="w-venue">National Tsing Hua University, two reports, 2022 and 2023. In Chinese.</span></li>
+      <li>Cultural heritage assessment of the Chongde archaeological site, Hualien. <span class="w-venue">With Y.-B. Chen and Y.-C. Yin, 2023. In Chinese.</span></li>
+      <li>Archaeological site surveys in New Taipei City. <span class="w-venue">National Taiwan University, two reports, 2021 and 2022. In Chinese.</span></li>
+      <li>Planning for professional courses in underwater cultural heritage. <span class="w-venue">Tamkang University, 2022. In Chinese.</span></li>
+      <li>Historical research on underwater cultural heritage near Taiwan, and shipwrecks in Taijiang under the Dutch East India Company. <span class="w-venue">Tamkang University, two reports, 2021. In Chinese.</span></li>
+      <li>Sunken Memory of the Sino-French Naval War. <span class="w-venue">M.A. thesis, Aix-Marseille University, 2020.</span></li>
+      <li>Experience the Irish Famine. <span class="w-venue">M.Phil. thesis, Trinity College Dublin, 2018.</span></li>
+    </ul></details>
+        <a class="link" href="https://orcid.org/0009-0006-1184-4243">ORCID 0009-0006-1184-4243</a>
+      </div>
+    </section>
+
+    <section class="layer tone-5" id="press" data-depth="36">
+      <div class="layer-mark"><span class="depth">36 m</span><span class="layer-name">Press and film</span></div>
+      <div>
+        <div class="film">
+          <a class="play" id="film" href="https://www.youtube.com/watch?v=mhZJ5VB5qZQ"><img src="img/audience.jpg" width="1200" height="800" alt="Pin-Wen Chen lecturing to an auditorium" loading="lazy"><span>Watch the film</span></a>
+          <p><b>Portraits of Women in Science and Technology</b> <span class="cjk" lang="zh-Hant">女科技人群像：水下文化資產研究員</span>, a short film in Chinese.</p>
         </div>
         <ul class="writing">
-          <li>
-            <span class="w-year">2024</span>
-            <span class="w-title">Archival research on shipwrecks in Taiwan's waters and its contribution to underwater surveys</span>
-            <span class="w-venue">30th EAA Annual Meeting, Rome</span>
-          </li>
-          <li>
-            <span class="w-year">2023</span>
-            <span class="w-title" lang="zh-Hant">潛入歷史：臺灣水下考古隊的海洋尋跡</span>
-            <span class="w-venue">Taiwan Marine Education Center Newsletter</span>
-          </li>
-          <li>
-            <span class="w-year">2022</span>
-            <span class="w-title" lang="zh-Hant">水下文化資產保存與教育推廣：以法國為例</span>
-            <span class="w-venue">International Ocean Information</span>
-          </li>
-          <li>
-            <span class="w-year">2021</span>
-            <span class="w-title">In-situ preservation and diver training in Taiwan's underwater cultural heritage management</span>
-            <span class="w-venue">4th Asia-Pacific Conference on Underwater Cultural Heritage</span>
-          </li>
+          <li><span class="w-year">2026</span><span class="w-title"><a href="https://nauticalarch.org/projects-2026/">Research projects</a></span><span class="w-venue">Institute of Nautical Archaeology</span></li>
+          <li><span class="w-year">2025</span><span class="w-title"><a href="https://artsci.tamu.edu/news/2025/11/texas-am-research-team-begins-search-for-missing-crew-of-wwii-bomber.html">Search for the missing crew of a WWII bomber</a></span><span class="w-venue">Texas A&amp;M College of Arts and Sciences</span></li>
+          <li><span class="w-year">2024</span><span class="w-title"><a href="https://www.wdhof.org/scholarship-recipient/pin-wen-chen">Advanced Dive Training Grant</a></span><span class="w-venue">Women Divers Hall of Fame</span></li>
+          <li><span class="w-year">2023</span><span class="w-title"><a href="https://liberalarts.tamu.edu/glasscock/2023-24-graduate-arrival-fellows/">Graduate Arrival Fellows</a></span><span class="w-venue">Glasscock Center for Humanities Research</span></li>
         </ul>
+        <div class="talks">
+          <figure class=""><img src="img/lecture.jpg" width="1200" height="900" alt="Pin-Wen Chen lecturing beside a slide titled Underwater Archaeology and Song-Yuan Dynasty Shipwrecks" loading="lazy"><figcaption>Guest lecture on Song–Yuan dynasty shipwrecks, Texas A&amp;M University, 2025</figcaption></figure>
+          <figure class=""><img src="img/rome.jpg" width="1536" height="737" alt="Pin-Wen Chen presenting in a lecture hall" loading="lazy"><figcaption>European Association of Archaeologists, Rome, 2024</figcaption></figure>
+        </div>
+        <div class="memory">
+          <img src="img/sunken-memory.png" width="640" height="640" alt="Sunken Memory logo: a junk under sail on a great wave" loading="lazy">
+          <div><h2>Sunken Memory <span class="cjk" lang="zh-Hant">潛入歷史</span></h2>
+          <p>I trained as a journalist before I became an archaeologist. Since 2017 I have written in Chinese about shipwrecks and life in the field, on <a href="https://www.instagram.com/sunken_memory/">Instagram</a> and <a href="https://www.facebook.com/SunkenMemo2017">Facebook</a>.</p></div>
+        </div>
       </div>
-      <p class="more"><a class="link" href="publications.html">Publications</a><a class="link" href="media.html">Media and talks</a></p>
     </section>
 
-    <!-- 40 m · Seabed / contact -->
+    <div class="settle" aria-hidden="true"></div>
+
     <section class="layer seabed" id="contact" data-depth="40">
       <div class="layer-mark"><span class="depth">40 m</span><span class="layer-name">Seabed</span></div>
       <div class="contact">
+        <div>
         <h2>Working on a survey, a collection or a story about the sea? Write to me.</h2>
         <a class="contact-mail" href="mailto:pwc@tamu.edu">pwc@tamu.edu</a>
         <ul class="contact-links">
-          <li><a href="https://www.linkedin.com/in/pwc-mer/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://orcid.org/0009-0009-3207-4712" target="_blank" rel="noopener">ORCID</a></li>
-          <li><a href="https://www.instagram.com/sunken_memory/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="contact.html">Contact page</a></li>
+          <li><a href="https://www.linkedin.com/in/pwc-mer/">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/sunken_memory/">Instagram</a></li>
         </ul>
+        </div>
+        <img src="img/scholar.jpg" width="1100" height="1100" alt="Portrait of Pin-Wen Chen at a café table" loading="lazy">
       </div>
-      <footer class="foot">
-        <p>&copy; 2026 Pin-Wen Chen</p>
-        <p>Updated December 2026</p>
-      </footer>
+      <footer class="foot"><p>&copy; 2026 Pin-Wen Chen</p><p>Updated December 2026</p></footer>
     </section>
 
   </main>
@@ -207,6 +222,8 @@
         var t = dark.getBoundingClientRect().top + dark.offsetHeight / 2;
         body.classList.toggle('is-deep', t < window.innerHeight * 0.5);
         body.classList.toggle('scrolled', hero.getBoundingClientRect().bottom < window.innerHeight * 0.5);
+        var sand = document.querySelector('.settle');
+        body.classList.toggle('on-sand', sand.getBoundingClientRect().bottom < window.innerHeight * 0.55);
         ticking = false;
       }
       window.addEventListener('scroll', function () {
@@ -229,6 +246,9 @@
         btn.setAttribute('aria-expanded', open);
         btn.textContent = open ? 'Close' : 'Menu';
       }
+      nav.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setOpen(false);
+      });
       btn.addEventListener('click', function () {
         setOpen(!nav.classList.contains('open'));
       });
@@ -240,5 +260,17 @@
       });
     })();
   </script>
+  <script>
+{ // On the real website the film plays in the page; elsewhere the link opens YouTube.
+  const film=document.getElementById('film');
+  if(/github\.io$/.test(location.hostname)) film.addEventListener('click',e=>{
+    e.preventDefault();
+    const box=document.createElement('div'),f=document.createElement('iframe');
+    box.className='play';f.src='https://www.youtube-nocookie.com/embed/mhZJ5VB5qZQ?autoplay=1';
+    f.title='Portraits of Women in Science and Technology';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
+    box.append(f);film.replaceWith(box);
+  });
+}
+</script>
 </body>
 </html>
