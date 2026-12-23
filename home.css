@@ -329,7 +329,7 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); max-width: 14em; text-wrap: balance;
 .layer > div { min-width: 0; max-width: 68rem; }
 .big { font-size: clamp(1.625rem, 2.5vw, 2.125rem); }
 .about { grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); }
-.about-photo img { aspect-ratio: 13 / 14; }
+.about-photo img { aspect-ratio: 1; }
 .about .facts { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); margin-top: 1rem; }
 .facts dt { font-size: 1.0625rem; } .facts dd { font-size: 1.3125rem; line-height: 1.4; } .facts dd + dd { margin-top: 0.35rem; }
 .facts .next { margin-top: 1.5rem; }
@@ -347,8 +347,7 @@ thead th, tbody td span { font-size: 1.0625rem; }
 .snaps .sq img { aspect-ratio: 5 / 4; }
 .talks { display: grid; grid-template-columns: minmax(0, 1.333fr) minmax(0, 2.084fr); gap: 1.5rem; margin-top: 3.5rem; }
 .talks img { height: auto; }
-.contact { max-width: 68rem !important; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.contact > img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.contact { max-width: 60rem !important; }
 .tone-3 figcaption, .tone-5 figcaption { color: var(--light-soft); }
 .tone-4 { background: linear-gradient(var(--deeper), #123344); }
 .tone-5 { background: linear-gradient(#123344, var(--abyss)); color: var(--light); }
@@ -387,6 +386,6 @@ body.on-sand .gauge { color: var(--sand-ink); } body.on-sand .gauge-fill { backg
   thead { display: none; } tbody tr { display: grid; padding: 1.1rem 0; border-bottom: 1px solid rgba(230,239,238,0.2); }
   tbody td, tbody td:first-child, tbody td:nth-child(2), tbody td:last-child { display: block; width: auto; padding: 0.1rem 0; border: 0; }
   .snaps { grid-template-columns: minmax(0, 1fr); } .snaps .wide, .snaps .tall, .snaps .sq { grid-column: 1 / -1; } .snaps .wide img { height: auto; aspect-ratio: 4 / 3; } .snaps .tall img { height: auto; aspect-ratio: 3 / 4; object-position: 50% 10%; } .snaps .sq:last-child { grid-column: 1 / -1; } .snaps .sq:last-child img { aspect-ratio: 4 / 3; }
-  .talks, .contact { grid-template-columns: minmax(0, 1fr); } .talks img { height: auto; } .contact > img { max-width: 20rem; }
+  .talks { grid-template-columns: minmax(0, 1fr); } .talks img { height: auto; }
   .writing li { grid-template-columns: minmax(0, 1fr); } .w-year { grid-row: auto; font-size: 1.125rem; }
 }
