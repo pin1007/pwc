@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Noto+Serif+TC:wght@400;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
 
   <!-- 0 m · Surface -->
   <section class="surface" data-depth="0">
-    <img class="surface-img" src="images/web/ocean.jpg" alt="" >
+    <img class="surface-img" src="ocean.jpg" alt="" >
     <div class="surface-shade"></div>
     <p class="surface-cjk" lang="zh-Hant">陳品彣</p>
     <div class="surface-text">
@@ -52,7 +52,7 @@
       <div class="layer-mark"><span class="depth">6 m</span><span class="layer-name">Who I am</span></div>
       <div class="about">
         <figure class="about-photo">
-          <img src="images/web/portrait.jpg" alt="Portrait of Pin-Wen Chen" loading="lazy">
+          <img src="portrait.jpg" alt="Portrait of Pin-Wen Chen" loading="lazy">
         </figure>
         <div class="about-text">
           <p class="big">PhD candidate in the Nautical Archaeology Program at Texas A&amp;M University. Before that, a decade between Taiwan, France, Ireland and the United States, on excavations, in archives and at sea.</p>
@@ -79,7 +79,7 @@
           <a class="link" href="research.html">Research portfolio</a>
         </div>
         <figure class="research-photo">
-          <img src="images/web/ship-model.jpg" alt="A Chinese junk model on a lab table next to a handheld 3D scanner" loading="lazy">
+          <img src="ship-model.jpg" alt="A Chinese junk model on a lab table next to a handheld 3D scanner" loading="lazy">
           <figcaption>Junk model before scanning, with a structured-light scanner and reference drawing.</figcaption>
         </figure>
       </div>
@@ -93,7 +93,7 @@
       <div class="layer-mark"><span class="depth">24 m</span><span class="layer-name">Dive log</span></div>
       <div class="field">
         <figure class="field-photo">
-          <img src="images/web/diving-wall.jpg" alt="A diver recording a submerged stone feature" loading="lazy">
+          <img src="diving-wall.jpg" alt="A diver recording a submerged stone feature" loading="lazy">
         </figure>
         <div class="field-log">
           <h2>Field seasons</h2>
@@ -183,27 +183,27 @@
       var marks = [];
       function measure() {
         marks = [].map.call(document.querySelectorAll('[data-depth]'), function (el) {
-          var m = el.querySelector('.layer-mark') || el;
-          return { y: m.getBoundingClientRect().top + window.scrollY, d: +el.dataset.depth };
+          return { y: el.getBoundingClientRect().top + window.scrollY, d: +el.dataset.depth };
         });
-        marks[0].y = 0;
+        // The footer may be shorter than the viewport. Reach 40 m at the last scroll position.
+        var last = marks[marks.length - 1];
+        last.y = Math.min(last.y, document.documentElement.scrollHeight - window.innerHeight);
       }
       measure();
 
       function update() {
         var h = document.documentElement.scrollHeight - window.innerHeight;
-        var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+        var y = Math.max(0, window.scrollY);
         // Interpolate between the depth markers so the gauge agrees with the section labels
-        var y = window.scrollY + window.innerHeight * 0.4;
         var d = 0;
         for (var i = 0; i < marks.length; i++) {
           var a = marks[i], b = marks[i + 1];
           if (!b) { d = a.d; break; }
           if (y < b.y) { d = a.d + (b.d - a.d) * Math.max(0, (y - a.y) / (b.y - a.y)); break; }
         }
-        if (p > 0.995) d = MAX;
+        if (h > 0 && y >= h - 1) d = MAX;
         num.textContent = Math.round(d);
-        fill.style.transform = 'scaleY(' + p + ')';
+        fill.style.transform = 'scaleY(' + (d / MAX) + ')';
         var t = dark.getBoundingClientRect().top + dark.offsetHeight / 2;
         body.classList.toggle('is-deep', t < window.innerHeight * 0.5);
         body.classList.toggle('scrolled', hero.getBoundingClientRect().bottom < window.innerHeight * 0.5);
@@ -214,6 +214,9 @@
       }, { passive: true });
       window.addEventListener('resize', function () { measure(); update(); });
       window.addEventListener('load', function () { measure(); update(); });
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(function () { measure(); update(); }).observe(body);
+      }
       update();
     })();
 
@@ -221,10 +224,19 @@
     (function () {
       var btn = document.querySelector('.top-toggle');
       var nav = document.getElementById('menu');
-      btn.addEventListener('click', function () {
-        var open = nav.classList.toggle('open');
+      function setOpen(open) {
+        nav.classList.toggle('open', open);
         btn.setAttribute('aria-expanded', open);
         btn.textContent = open ? 'Close' : 'Menu';
+      }
+      btn.addEventListener('click', function () {
+        setOpen(!nav.classList.contains('open'));
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && nav.classList.contains('open')) {
+          setOpen(false);
+          btn.focus();
+        }
       });
     })();
   </script>
